@@ -18,10 +18,13 @@
 
 | 项目 | 技术 | 说明 |
 |---|---|---|
+| [DAH 工具站（核心版）](https://github.com/lans-wb/lans-wb/tree/main/dah) | Python 3.10+ / MCP | 非 LLM 确定性 Agent 内核：确定性交付、证据推理、上下文保真、MCP 工具组；MIT，代码与文档在 [`dah/`](dah/) |
 | [《合疆》HEJIANG](https://github.com/lans-wb/hejiang) | HTML5 + Android | 原创单机大战略游戏：6 关战役、4 档 AI、80 条原创事件、3 首原创 BGM；附 Android APK（可玩 Demo，半成品） |
 | [《迷云》Demo](https://github.com/lans-wb/miyun-demo) | Godot 4.7.2 | 原创侦探解谜游戏，含一个完整案件《序章 · 坠落的天台》（Demo，未完成） |
 
 > 以上为个人原创作品，代码/素材许可见各仓库 README 与 LICENSE；商务合作或定制请通过下方方式联系。
+>
+> DAH 为公开核心版：不包含运行数据、搜索/调用记录、记忆与本机 sidecar，详见 [`dah/README.md`](dah/README.md) 与 [`dah/NOTICE.md`](dah/NOTICE.md)。
 
 ## 样例作品
 

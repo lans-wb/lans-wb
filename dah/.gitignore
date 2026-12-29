@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# DAH 运行时数据（可重建；演示证据在 data/demo/ 也属运行时产物）
+data/
+
+# 本地环境
+.venv/
+.venv-*/
+.tmp_*
+.dah/
+.dshwolf/
+.guard/
+skydive/
+research/
+*.log
+*.pid
